@@ -1,0 +1,7 @@
+{
+  "name": "Muhammad Atim - AI Architect Portfolio",
+  "description": "A high-end, professional portfolio for Muhammad Atim, specializing in custom AI Chatbots, LLM integrations, and automation solutions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
